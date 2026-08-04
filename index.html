@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grupo BCAD | Bailarinos de Cristo, Amor e Doações - Fortaleza, CE</title>
+  <meta name="description" content="Grupo BCAD (Bailarinos de Cristo, Amor e Doações) - Associação sem fins lucrativos atuando desde 1994 em Fortaleza - CE. Promoção da reinserção e integração social de crianças, adolescentes, jovens e adultos.">
+  <meta name="keywords" content="Grupo BCAD, Bailarinos de Cristo Amor e Doações, Janne Ruth, FENDAFOR, Dança Fortaleza, ONG Ceará, Projetos Sociais Fortaleza, Dança Adulto, Teatro Comunidade">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVBAR
+       ========================================== -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="#inicio" class="logo" aria-label="Página inicial do Grupo BCAD">
+        <img src="assets/logo.svg" alt="Logotipo Oficial do Grupo BCAD">
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#quem-somos" class="nav-link">Quem Somos</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#espetaculos" class="nav-link">Espetáculos & FENDAFOR</a>
+        <a href="#como-apoiar" class="nav-link">Como Apoiar</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary" id="open-donate-modal">
+          <i class="fa-solid fa-heart"></i> DOE AGORA
+        </button>
+        <button class="hamburger" id="hamburger-toggle" aria-label="Abrir Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge badge-red">
+          <i class="fa-solid fa-location-dot"></i> Desde 1994 no Ceará
+        </span>
+        <h1 class="hero-title">
+          Promovendo a reinserção de <span>crianças, jovens e adultos</span> através da arte.
+        </h1>
+        <p class="hero-description">
+          O <strong>Grupo BCAD (Bailarinos de Cristo, Amor e Doações)</strong> é uma associação sem fins lucrativos em Fortaleza - CE dedicada a integrar socialmente crianças, adolescentes, jovens e adultos em situação de risco social ou vulnerabilidade socioeconômica.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary btn-lg" id="hero-donate-btn">
+            <i class="fa-solid fa-heart"></i> Fazer uma Doação
+          </button>
+          <a href="#projetos" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-compass"></i> Conheça as Ações
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="hero-image-wrapper">
+          <img src="assets/hero_dance.png" alt="Apresentação artística do Grupo BCAD abrangendo diferentes gerações">
+        </div>
+        <div class="hero-floating-card">
+          <div class="icon-box">
+            <i class="fa-solid fa-hands-holding-heart"></i>
+          </div>
+          <div class="text-box">
+            <h4>Inclusão Geral</h4>
+            <p>De Crianças a Adultos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       IMPACT COUNTER BAR
+       ========================================== -->
+  <section class="impact-bar">
+    <div class="container counter-grid">
+      <div class="counter-item">
+        <div class="counter-number" data-target="30">30+</div>
+        <div class="counter-label">Anos de Atuação no Ceará</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-number" data-target="10000">10k+</div>
+        <div class="counter-label">Pessoas de Todas as Idades Beneficiadas</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-number" data-target="24">24+</div>
+        <div class="counter-label">Edições do FENDAFOR Realizadas</div>
+      </div>
+      <div class="counter-item">
+        <div class="counter-number" data-target="100">100%</div>
+        <div class="counter-label">Gratuito e Sem Discriminação</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT SECTION (QUEM SOMOS & JANNE RUTH)
+       ========================================== -->
+  <section class="about" id="quem-somos">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-media">
+          <div style="position: relative;">
+            <img src="assets/janne_ruth.jpg" alt="Janne Ruth, fundadora do Grupo BCAD" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-md); width: 100%; height: 420px; object-fit: cover;">
+            <div style="position: absolute; bottom: 15px; left: 15px; right: 15px; background: rgba(17,24,39,0.85); backdrop-filter: blur(6px); color: white; padding: 1rem; border-radius: var(--radius-md);">
+              <h4 style="color: white; font-size: 1.1rem; margin-bottom: 0.2rem;">Janne Ruth (1962 – 2025)</h4>
+              <p style="font-size: 0.85rem; color: #D1D5DB; margin-bottom: 0;">Fundadora, Bailarina, Assistente Social e Gestora do Grupo BCAD e FENDAFOR.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="subtitle">Legado & Trajetória Institucional</span>
+          <h3>Bailarinos de Cristo, Amor e Doações (Grupo BCAD)</h3>
+          <p>
+            Fundado em 1994 no município de Fortaleza - CE (Bairro Bela Vista), o <strong>Grupo BCAD</strong> nasceu da união entre arte e ação social. Temos como missão promover a reinserção e integração social de **crianças e adolescentes, jovens e adultos** em situação de risco social e/ou vulnerabilidade socioeconômica.
+          </p>
+          <p>
+            A instituição destina-se à prestação de serviços gratuitos às comunidades que assiste, em caráter permanente e sem qualquer tipo de discriminação, além de proporcionar e realizar espetáculos, festivais e mostras de dança e teatro que beneficiam todo o território nacional.
+          </p>
+
+          <div class="values-grid">
+            <div class="value-card">
+              <div class="value-icon"><i class="fa-solid fa-bullseye"></i></div>
+              <h4>Missão</h4>
+              <p>Promover a integração social e cidadania para todas as idades.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-icon"><i class="fa-solid fa-eye"></i></div>
+              <h4>Visão</h4>
+              <p>Ser referência nacional em inclusão de crianças, jovens e adultos pela arte.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-icon"><i class="fa-solid fa-star"></i></div>
+              <h4>Valores</h4>
+              <p>Amor ao próximo, igualdade sem discriminação, ética e dedicação.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROJECTS SECTION
+       ========================================== -->
+  <section class="projects" id="projetos">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Pilares de Atuação</span>
+        <h2>Nossas Ações de Integração</h2>
+        <p>Ações formativas e culturais projetadas para acolher e desenvolver pessoas de todas as faixas etárias.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Card 1 -->
+        <article class="project-card">
+          <div class="project-img">
+            <span class="project-tag">Dança para Todos</span>
+            <img src="assets/hero_dance.png" alt="Aulas reais de dança do Grupo BCAD">
+          </div>
+          <div class="project-body">
+            <h3>Formação em Dança</h3>
+            <p>Aulas de ballet clássico, dança contemporânea e danças urbanas para crianças, adolescentes, jovens e adultos, estimulando talentos em qualquer fase da vida.</p>
+            <a href="#como-apoiar" class="project-link">Apoiar esta causa <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card">
+          <div class="project-img">
+            <span class="project-tag">Teatro & Expressão</span>
+            <img src="assets/theater.png" alt="Apresentação de Teatro FENDANIT">
+          </div>
+          <div class="project-body">
+            <h3>Teatro & Formação Artística</h3>
+            <p>Oficinas de expressão corporal, formação teatral e montagem de espetáculos intergeracionais apresentados nacionalmente.</p>
+            <a href="#como-apoiar" class="project-link">Apoiar esta causa <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card">
+          <div class="project-img">
+            <span class="project-tag">Festivais</span>
+            <img src="assets/sports.png" alt="Festival FENDAFOR">
+          </div>
+          <div class="project-body">
+            <h3>FENDAFOR & Intercâmbio</h3>
+            <p>O Festival Internacional de Dança de Fortaleza democratiza a dança, integrando estudantes, bailarinos amadores e profissionais de todas as idades.</p>
+            <a href="#como-apoiar" class="project-link">Apoiar esta causa <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="project-card">
+          <div class="project-img">
+            <span class="project-tag">Ação Social</span>
+            <img src="assets/education.png" alt="Ação social e comunitária do Grupo BCAD">
+          </div>
+          <div class="project-body">
+            <h3>Cidadania & Apoio Comunitário</h3>
+            <p>Atendimento contínuo, palestras informativas, reforço educativo e acolhimento psicossocial para crianças, jovens, adultos e idosos.</p>
+            <a href="#como-apoiar" class="project-link">Apoiar esta causa <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CULTURAL SHOWCASE SECTION
+       ========================================== -->
+  <section class="cultural" id="espetaculos">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Circulação Cultural</span>
+        <h2>Espetáculos, Festivais e Mostras</h2>
+        <p>Ações e festivais nacionais que geram oportunidades de inclusão e expressão cênica.</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-filter="todos">Todos</button>
+        <button class="tab-btn" data-filter="danca">Dança</button>
+        <button class="tab-btn" data-filter="teatro">Teatro</button>
+        <button class="tab-btn" data-filter="festivais">Festivais</button>
+      </div>
+
+      <div class="shows-grid">
+        <div class="show-card" data-category="danca">
+          <div class="show-thumb">
+            <img src="assets/hero_dance.png" alt="Apresentação de dança do Grupo BCAD">
+          </div>
+          <div class="show-content">
+            <div class="show-meta">
+              <span><i class="fa-regular fa-calendar"></i> Circulação Nacional</span>
+              <span><i class="fa-solid fa-masks-theater"></i> Dança</span>
+            </div>
+            <h4>Mostra de Dança de Fortaleza</h4>
+            <p>Coreografias que integram alunos de diversas faixas etárias, promovendo o intercâmbio de experiências nos palcos.</p>
+          </div>
+        </div>
+
+        <div class="show-card" data-category="teatro">
+          <div class="show-thumb">
+            <img src="assets/theater.png" alt="Espetáculo Teatral FENDANIT">
+          </div>
+          <div class="show-content">
+            <div class="show-meta">
+              <span><i class="fa-regular fa-calendar"></i> Mostra Cultural</span>
+              <span><i class="fa-solid fa-masks-theater"></i> Teatro</span>
+            </div>
+            <h4>Espetáculo "Vozes da Arte"</h4>
+            <p>Montagem teatral com a participação de jovens e adultos das comunidades assistidas pelo Grupo BCAD.</p>
+          </div>
+        </div>
+
+        <div class="show-card" data-category="festivais">
+          <div class="show-thumb">
+            <img src="assets/education.png" alt="FENDATAL Evento BCAD">
+          </div>
+          <div class="show-content">
+            <div class="show-meta">
+              <span><i class="fa-regular fa-calendar"></i> Ceará</span>
+              <span><i class="fa-solid fa-star"></i> Festival</span>
+            </div>
+            <h4>FENDAFOR & Fendatal</h4>
+            <p>Espetáculos que reúnem bailarinos de todas as gerações, promovendo cultura em caráter permanente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DONATION & SUPPORT SECTION
+       ========================================== -->
+  <section class="support" id="como-apoiar">
+    <div class="container">
+      <div class="support-box">
+        <div class="support-info">
+          <h2>Sua doação ajuda a acolher e integrar quem mais precisa</h2>
+          <p>
+            O Grupo BCAD presta serviços 100% gratuitos. Sua contribuição via PIX garante a manutenção das atividades diárias, contratação de profissionais e alimentação para crianças, jovens e adultos assistidos.
+          </p>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <button class="btn btn-primary btn-lg" id="pix-copy-trigger">
+              <i class="fa-solid fa-copy"></i> Copiar Chave PIX
+            </button>
+            <button class="btn btn-outline btn-lg" style="color: white; border-color: rgba(255,255,255,0.3);" id="open-volunteer-modal">
+              <i class="fa-solid fa-user-plus"></i> Seja Voluntário
+            </button>
+          </div>
+        </div>
+
+        <div class="pix-card">
+          <img src="assets/logo.svg" alt="Grupo BCAD Logo" style="height: 60px; margin: 0 auto 1rem;">
+          <h3>Doação Instantânea via PIX</h3>
+          <p>Utilize a Chave CNPJ oficial do Grupo BCAD abaixo para doar pelo app do seu banco:</p>
+          
+          <div class="pix-key-box">
+            <span class="pix-key-text" id="pix-key-val">01.994.000/0001-85</span>
+            <button class="btn btn-sm btn-primary" id="pix-copy-btn">Copiar</button>
+          </div>
+          <small style="color: var(--color-gray);">Banco do Brasil | Favorecido: Grupo BCAD Associação</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TESTIMONIALS SECTION
+       ========================================== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Depoimentos</span>
+        <h2>Vozes de quem vivencia a transformação</h2>
+      </div>
+
+      <div class="testimonial-card">
+        <p class="testimonial-quote">
+          "O Grupo BCAD acolhe a comunidade da Bela Vista sem distinção de idade. Encontrei aqui um espaço de reinserção social e valorização artística, tanto para as crianças quanto para nós, adultos. O legado de inclusão é incrível!"
+        </p>
+        <div class="testimonial-author">
+          <div class="avatar">A</div>
+          <div class="author-info">
+            <h5>Beneficiário Adulto</h5>
+            <p>Morador assistido em Fortaleza - CE</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT & LOCATION SECTION
+       ========================================== -->
+  <section class="contact" id="contato">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="subtitle">Fale Conosco</span>
+          <h3>Venha conhecer a sede do Grupo BCAD</h3>
+          <p>Estamos localizados em Fortaleza - CE, prontos para acolher voluntários, parceiros e novos alunos de todas as idades.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-details">
+              <h5>Sede Institucional</h5>
+              <p>Rua Paraná, nº 03 – Bairro Bela Vista, Fortaleza - CE, CEP 60442-080</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-details">
+              <h5>E-mail Institucional</h5>
+              <p>contato@grupobcad.org.br / fendafor@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-details">
+              <h5>Telefone / WhatsApp</h5>
+              <p>(85) 98888-1994 / (85) 3200-1994</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form-el">
+          <h3>Envie uma Mensagem</h3>
+          <div class="form-group">
+            <label for="name">Nome Completo</label>
+            <input type="text" id="name" class="form-control" placeholder="Seu nome" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail de Contato</label>
+            <input type="email" id="email" class="form-control" placeholder="seuemail@exemplo.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Assunto</label>
+            <select id="subject" class="form-control" required>
+              <option value="duvida">Tirar uma dúvida</option>
+              <option value="voluntario">Desejo ser voluntário</option>
+              <option value="fendafor">Informações FENDAFOR</option>
+              <option value="parceria">Parceria Corporativa</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" class="form-control" placeholder="Como podemos te ajudar?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+            <i class="fa-solid fa-paper-plane"></i> Enviar Mensagem
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" alt="Grupo BCAD" class="footer-logo" style="background: white; padding: 6px; border-radius: 8px;">
+          <p>
+            Grupo BCAD (Bailarinos de Cristo, Amor e Doações). Associação sem fins lucrativos fundada em 1994 no bairro Bela Vista em Fortaleza - CE.
+          </p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/grupobcad" target="_blank" class="social-icon" aria-label="Instagram do Grupo BCAD"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" class="social-icon" aria-label="Facebook do Grupo BCAD"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" class="social-icon" aria-label="YouTube do Grupo BCAD"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#quem-somos">Quem Somos</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#espetaculos">FENDAFOR</a></li>
+            <li><a href="#como-apoiar">Como Apoiar</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Localização & Contato</h4>
+          <p><i class="fa-solid fa-location-dot" style="color: var(--color-primary);"></i> Rua Paraná, 03 - Bela Vista, Fortaleza/CE</p>
+          <p><i class="fa-solid fa-phone" style="color: var(--color-primary);"></i> (85) 98888-1994</p>
+          <p><i class="fa-solid fa-envelope" style="color: var(--color-primary);"></i> contato@grupobcad.org.br</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Grupo BCAD (Bailarinos de Cristo, Amor e Doações) - Todos os direitos reservados. Fortaleza - CE.</p>
+        <p>Homenagem ao legado de Janne Ruth e de toda a equipe BCAD.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FLOATING WHATSAPP BUTTON
+       ========================================== -->
+  <a href="https://wa.me/5585988881994?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Grupo%20BCAD." target="_blank" class="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ==========================================
+       DONATION PIX MODAL
+       ========================================== -->
+  <div class="modal-backdrop" id="donate-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="close-donate-modal">&times;</button>
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <img src="assets/logo.svg" alt="Grupo BCAD Logo" style="height: 65px; margin: 0 auto 0.5rem;">
+        <h3 style="font-size: 1.6rem; color: var(--color-dark);">Apoie o Grupo BCAD</h3>
+        <p style="color: var(--color-gray); font-size: 0.95rem;">Sua doação garante ações gratuitas para crianças, jovens e adultos em Fortaleza.</p>
+      </div>
+
+      <div class="pix-key-box" style="margin-bottom: 1.5rem;">
+        <span class="pix-key-text" id="modal-pix-val">01.994.000/0001-85</span>
+        <button class="btn btn-sm btn-primary" id="modal-pix-copy-btn">Copiar</button>
+      </div>
+
+      <div style="background: var(--color-bg-alt); padding: 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; color: var(--color-dark-muted); line-height: 1.5;">
+        <p><strong>Favorecido:</strong> Grupo BCAD Associação</p>
+        <p><strong>CNPJ:</strong> 01.994.000/0001-85</p>
+        <p><strong>Banco:</strong> Banco do Brasil S.A.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-text">Chave PIX copiada com sucesso!</span>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
